@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <h1>Pokedéx</h1>
+
+            <div class="search-box">
+                <input type="text" id="btnPokemon" placeholder="Digite o nome ou número do Pokémon">
+                <button id="btnPesquisar" onclick="PesquisarPokemon()">🔍</button>
+            </div>
+
+            <div class="resultado">
+                <h2 id="NomePokemon"></h2>
+                <h3 id="NumeroPokemon"></h3>
+                <div id="FotoPokemon"></div>
+                <h3 id="TipoPokemon"></h3>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
